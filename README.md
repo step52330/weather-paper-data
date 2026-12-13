@@ -9,7 +9,7 @@
 
 ---
 
-## Pour tout le monde · For everyone
+## En bref · In brief
 
 **FR** — La réponse est oui — un peu, et seulement la nuit. Le marché est redoutablement efficace
 sur les maximas du jour, mais approximatif sur les minimas nocturnes, là où personne ne veille.
@@ -27,7 +27,7 @@ you get filled precisely when you are wrong — absorb everything. The quoted pr
 price of uncertainty. Along the way, the physics of cities reveals itself inside the models' own
 errors — and, defying intuition, very fine-mesh models do not beat global ones on extremes.
 
-## Pour les scientifiques · For scientists
+## Résultats clés · Key results
 
 | Résultat · Result | Mesure · Measure |
 |---|---|
