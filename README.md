@@ -35,6 +35,7 @@ errors — and, defying intuition, very fine-mesh models do not beat global ones
 | Asymétrie d'efficience jour/nuit | maximas : marché +0,128 Brier IC95 [+0,109 ; +0,147] ; minimas : modèle −0,018 [−0,056 ; +0,021] |
 | Mécanisme microclimatique (fixed effects, 27 048 couples, 92 j) | signature vent × biais r = −0,354, p ≈ 0,013 — signes opposés cuvettes/îlots |
 | Mailles fines (AROME-HD 1,3 km, RRFS 3 km) vs globaux | défaite solo significative, répliquée deux saisons ; valeur en blend instable |
+| Timing de la price discovery × géographie des écarts | r = +0,776, p < 0,001 (26 villes, trades live) — places financières : trading terminé la veille (médiane 11,8 h avant l'aube) ; villes modèle-gagne : marché de nowcasting (médiane 1,5 h) — l'attention nocturne naïve réfutée |
 | Sélection adverse à l'exécution passive | winrate fills 8,5 % vs non-fills 45,1 % — le fill est l'événement adverse |
 | Monétisabilité | nulle en passif ; la winrate réelle tombe *à l'intérieur* du spread |
 
@@ -47,8 +48,8 @@ dans les PDF ci-dessous.
 
 | Fichier | Description |
 |---|---|
-| `weather-paper-FR-2026-12.pdf` | Le papier complet — français, 38 pages, 13 figures |
-| `weather-paper-EN-2026-12.pdf` | The full paper — English, 36 pages, 13 figures |
+| `weather-paper-FR-2026-12.pdf` | Le papier complet — français, 40 pages, 14 figures |
+| `weather-paper-EN-2026-12.pdf` | The full paper — English, 38 pages, 14 figures |
 | `weather-climat.json.gz` | Corpus principal — 27 048 couples ville-jour-modèle, 92 j d'été : prévisions GFS/ECMWF/ICON, observations METAR, covariables ERA5. Convention `errC = obsC − fcC` |
 | `weather-climat-arome.json.gz` | Extension maille fine — AROME-HD 1,3 km, 6 villes européennes, mêmes 92 jours |
 | `weather-winter-rrfs.json.gz` | Corpus hiver — 12 villes US × 31 j, 4 modèles + RRFS 3 km |
